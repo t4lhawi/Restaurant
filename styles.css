@@ -68,6 +68,12 @@ body {
 		flex-wrap: wrap;
 		align-items: center;
 		justify-content: space-between;
+		margin-inline: 8%;
+	}
+
+	.header-logo {
+		margin-top: 10%;
+		height: 50px;
 	}
 
 	.link-container {
@@ -75,13 +81,6 @@ body {
 		flex-wrap: wrap;
 		justify-content: space-evenly;
 		width: 50%;
-	}
-
-
-	.header-logo {
-		margin-left: 50%;
-		margin-top: 10%;
-		height: 50px;
 	}
 
 	.menu-item {
@@ -334,7 +333,6 @@ body {
 		height: 100vh;
 	}
 
-
 	.hero-item.hero-image {
 		background-image: url("/Images/Image-Hero-phones.avif");
 		background-position: 50% 50%;
@@ -343,7 +341,6 @@ body {
 		animation-iteration-count: 1;
 		animation-fill-mode: forwards;
 	}
-
 
 	.hero-item {
 		background-position: 60% 40%;
@@ -408,10 +405,6 @@ body {
 		background-color: #ff8700;
 		transform: translate(0px, -3px);
 	}
-
-
-
-
 
 	.about-section.about-image {
 		background-image: url("/Images/Couscous-About-Phones.avif");
